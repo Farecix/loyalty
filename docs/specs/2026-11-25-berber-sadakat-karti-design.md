@@ -73,7 +73,7 @@ Başlangıçta **tek bir berber** için kurulacak; ancak ileride **birçok berbe
 | Yol | Artı | Eksi |
 |---|---|---|
 | **A) Sıfırdan: Supabase + web uygulaması, Netlify'da** – **SEÇİLDİ** | Kod tamamen sizin, çok berbere geçiş en kolay, mevcut bağlantılar hazır | Değişiklikler için geliştirici gerekir |
-| B) Lovable | Görsel editörle kendiniz düzenlersiniz | Kredi harcar, yapı üzerinde daha az kontrol |
+| B) Hazır site kurucu | Görsel editörle kendiniz düzenlersiniz | Kredi harcar, yapı üzerinde daha az kontrol |
 | C) Apple/Google Wallet kartı | En "gerçek kart" hissi | Apple geliştirici hesabı (99$/yıl), ek kurulum; A'nın üstüne 2. aşama |
 
 Kullanıcı A'yı seçti.
